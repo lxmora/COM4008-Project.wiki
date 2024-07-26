@@ -1,4 +1,4 @@
-#Entity
+# Entity
 
 Base Class for all game Entities
 

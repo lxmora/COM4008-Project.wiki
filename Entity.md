@@ -8,3 +8,8 @@ Class Entity(drawbox : pygame.Rect, collisionbox : pygame.Rect)
 * Drawbox - Stores drawn Rects for rendering purposes
 
 * Collisionbox - Defines a Rect to use for the entities collision
+
+### Subclasses
+
+* [Wall](https://github.com/lxmora/COM4008-Project/wiki/Wall)
+* [Ballon](https://github.com/lxmora/COM4008-Project/wiki/Ballon)

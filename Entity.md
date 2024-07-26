@@ -5,9 +5,9 @@ Base Class for all game Entities
 Class Entity(drawbox : pygame.Rect, collisionbox : pygame.Rect)
 
 ### Attributes
-* Drawbox - Stores drawn Rects for rendering purposes
+* Rect drawbox - Stores drawn Rects for rendering purposes
 
-* Collisionbox - Defines a Rect to use for the entities collision
+* Rect collisionbox - Defines a Rect to use for the entities collision
 
 ### Subclasses
 

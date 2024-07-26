@@ -6,4 +6,4 @@ Class Balloon(drawbox : pygame.Rect, collisionbox : pygame.Rect)
 
 ### Attributes
 
-* Velocity - velocity of the balloon in px/s, positive is right
+* int velocity - velocity of the balloon in px/s, positive is right

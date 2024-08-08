@@ -10,9 +10,11 @@ Class Entity(drawbox : pygame.Rect, collisionbox : pygame.Rect)
 
 * Rect collisionbox - Defines a Rect to use for the entities collision
 
+* Surface image - Stores the sprite of the entity 
 
 ### Subclasses
 
 * [Wall](https://github.com/lxmora/COM4008-Project/wiki/Wall)
 * [Balloon](https://github.com/lxmora/COM4008-Project/wiki/Balloon)
+
 

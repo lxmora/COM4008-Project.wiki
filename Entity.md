@@ -10,14 +10,6 @@ Class Entity(drawbox : pygame.Rect, collisionbox : pygame.Rect)
 
 * Rect collisionbox - Defines a Rect to use for the entities collision
 
-### Functions
-
-moveLeft(self) - 
-changes the velocity of the balloon to the left
-
-moveRight(self) - 
-changes the velocity of the ballon to the right 
-
 
 ### Subclasses
 

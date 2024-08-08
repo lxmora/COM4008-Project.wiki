@@ -14,7 +14,7 @@ Class Entity(drawbox : pygame.Rect, collisionbox : pygame.Rect)
 
 ### Subclasses
 
-* [Wall](https://github.com/lxmora/COM4008-Project/wiki/Wall)
+* [Obstacle](https://github.com/lxmora/COM4008-Project/wiki/Wall)
 * [Balloon](https://github.com/lxmora/COM4008-Project/wiki/Balloon)
 
 

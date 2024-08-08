@@ -12,9 +12,11 @@ Class Entity(drawbox : pygame.Rect, collisionbox : pygame.Rect)
 
 ### Functions
 
-* moveLeft(self) - changes the velocity of the balloon to the left
+moveLeft(self) - 
+changes the velocity of the balloon to the left
 
-* moveRight(self) - changes the velocity of the ballon to the right 
+moveRight(self) - 
+changes the velocity of the ballon to the right 
 
 
 ### Subclasses
